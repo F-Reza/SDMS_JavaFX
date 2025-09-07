@@ -1,0 +1,2 @@
+Main-Class: LOGIN
+Class-Path: lib/jcalendar-1.4.jar lib/mysql-connector-j-9.3.0.jar
