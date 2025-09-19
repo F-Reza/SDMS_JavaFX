@@ -258,7 +258,7 @@ public class Login_UI extends javax.swing.JFrame {
 		} catch (SQLException ex) {
 			JOptionPane.showMessageDialog(this, "Database error: " + ex.getMessage());
 		}
-	} //GEN-LAST:event_loginBtnActionPerformed
+	}                                         
 
     private void cancelBtnActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cancelBtnActionPerformed
         System.exit(0);
